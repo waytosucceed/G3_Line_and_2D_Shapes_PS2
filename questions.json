@@ -1,0 +1,157 @@
+{
+  "heading": "G3_Closed and Open Shapes, 2D Sahpes",
+  "topics": [
+    {
+      "heading": "Closed and Open Shapes, 2D Sahpes",
+      "questions": [
+  {
+    "questionNo": "Q1",
+    "question": ["In the art class, Sarah saw a drawing of the letter “C”.<br>What type of shape is it?"],
+    "options": [
+      {"text": "Open shape"},
+      {"text": "Closed shape"}
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/16.png"
+  },
+  {
+    "questionNo": "Q2",
+    "question": ["Jason saw a drawing of a coin.<br>What type of shape is it?"],
+    "options": [
+      {"text": "Open shape"},
+      {"text": "Closed shape"}
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/17.png"
+  },
+  {
+    "questionNo": "Q3",
+    "question": ["Sarah noticed a drawing of a curved line that does not join at the ends.<br>What type of shape is it?"],
+    "options": [
+      {"text": "Open shape"},
+      {"text": "Closed shape"}
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/18.png"
+  },
+  {
+    "questionNo": "Q4",
+    "question": ["In the art class, Jason saw a drawing of the letter “U”.<br>He says this is a closed shape.<br>Is he correct or not?"],
+    "options": [
+      {"text": "Yes"},
+      {"text": "No"}
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/19.png"
+  },
+  {
+    "questionNo": "Q5",
+    "question": ["Sarah saw a drawing of a ring.<br>She says this is a closed shape.<br>Is she correct or not?"],
+    "options": [
+      {"text": "Yes"},
+      {"text": "No"}
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/20.png"
+  },
+  {
+    "questionNo": "Q6",
+    "question": ["Jason saw a drawing of a zigzag line that does not join at the ends.<br>He says this is a closed shape.<br>Is he correct or not?"],
+    "options": [
+      {"text": "Yes"},
+      {"text": "No"}
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/21.png"
+  },
+  {
+    "questionNo": "Q7",
+    "question": ["In the art class, Sarah saw a shape with 5 sides.<br>What is the name of this shape?"],
+    "options": [
+      {"text": "Hexagon"},
+      {"text": "Triangle"},
+      {"text": "Pentagon"},
+      {"text": "Square"}
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/22.png"
+  },
+  {
+    "questionNo": "Q8",
+    "question": ["Jason saw a shape with 6 sides.<br>What is the name of this shape?"],
+    "options": [
+      {"text": "Rectangle"},
+      {"text": "Hexagon"},
+      {"text": "Triangle"},
+      {"text": "Square"}
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/23.png"
+  },
+  {
+    "questionNo": "Q9",
+    "question": ["Sarah saw a shape with 7 sides.<br>What is the name of this shape?"],
+    "options": [
+      {"text": "Heptagon"},
+      {"text": "Octagon"},
+      {"text": "Pentagon"},
+      {"text": "Triangle"}
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/24.png"
+  },
+  {
+    "questionNo": "Q10",
+    "question": ["In the art class, Jason saw a shape with 4 sides.<br><img width='35%' src='./assests/images/question/25.png'><br>This shape is called a ______."],
+    "input": [""],
+    "answer": ["quadrilateral"]
+  },
+  {
+    "questionNo": "Q11",
+    "question": ["Sarah saw a shape with 3 sides.<br><img width='35%' src='./assests/images/question/26.png'><br>This shape is called a ______."],
+    "input": [""],
+    "answer": ["triangle"]
+  },
+  {
+    "questionNo": "Q12",
+    "question": ["Jason saw a shape with 8 sides.<br><img width='35%' src='./assests/images/question/27.png'><br>This shape is called a ______."],
+    "input": ["" ],
+    "answer": ["octagon"]
+  },
+  {
+    "questionNo": "Q13",
+    "question": ["In the art class, Sarah saw a shape with all sides joined and no gaps.<br>Sarah says it is an open shape.<br>Jason says it is a closed shape.<br>Who is correct?"],
+    "options": [
+      {"text": "Sarah"},
+      {"text": "Jason"}
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/28.png"
+  },
+  {
+    "questionNo": "Q14",
+    "question": ["Jason saw a shape with 6 sides.<br>Jason says it is a hexagon.<br>Sarah says it is a pentagon.<br>Who is correct?"],
+    "options": [
+      {"text": "Sarah"},
+      {"text": "Jason"}
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/29.png"
+  },
+  {
+    "questionNo": "Q15",
+    "question": ["In the art class, Sarah saw a figure made using triangles.<br>How many triangles are there in the figure?"],
+    "options": [
+      {"text": "3"},
+      {"text": "4"},
+      {"text": "5"},
+      {"text": "6"}
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/30.png"
+  }
+]
+
+    }
+  ]
+}
